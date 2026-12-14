@@ -1,0 +1,9 @@
+id	password	last_login	is_superuser	username	first_name	last_name	email	is_staff	is_active	date_joined
+6	pbkdf2_sha256$1200000$5P0CRsapTlizlbxuBI4Aeu$OYNHYrKsyQ3/Sd2RwTyy/YqxOw/nYfF0SBOp8vGupK0=	2026-08-03 05:30:27.734314	1	touken	Lizzy Leyla	Baron Barrero		1	1	2026-08-02 01:30:51.000000
+7	pbkdf2_sha256$1200000$F0Fq7FWayCCXU67ecImUPe$4upfKEt5aMCMEFj5Et3BgRVAqfELZYAkMk4eGK6mT/A=	2026-08-03 02:59:00.262933	0	touken_1			touken_1@gmail.com	0	1	2026-08-02 14:06:21.968541
+10	pbkdf2_sha256$1200000$4hG1U0uJImpiHqY9Bhw7j7$7UcrrXiy4wTxXnax80+WaUm0VVrTHI4pUXs8qeLv+6I=	2026-08-03 00:41:34.937858	0	touken_2			touken_2@gmail.com	0	1	2026-08-03 00:41:33.292810
+11	pbkdf2_sha256$1200000$CXtLbRNwa9nHr6QLAfuqqP$qNpBa1YZ+96AaAHR781+buHq0k1jlmfieRQSDg2RY8w=	2026-08-03 01:09:07.130364	0	touken_3			touken_3@gmail.com	0	1	2026-08-03 00:50:56.508047
+12	pbkdf2_sha256$1200000$0PLiH8DUFfIn1hSrECXur0$il8dgBE6e+bpDDweoVc6J0Opsa2O9wsXdKEn44jPDgc=	2026-08-03 00:59:01.613485	0	touken_4			touken_4@gmail.com	0	1	2026-08-03 00:52:35.988464
+13	pbkdf2_sha256$1200000$ax5ydo51SmzAn5QxM62Msl$oH1KPotZv3cOw1RAiDsM+TJ7/h0013zwFzmL+ES2lOw=	2026-08-03 05:31:00.824274	0	usuario_prueba_mujer			usuario_prueba_mujer@gmail.com	0	1	2026-08-03 04:39:04.422050
+14	pbkdf2_sha256$1200000$FAIWufKlQawvj6AliviSCL$ZQw7i2QQ6qHLaDwPlySDV3mLScYDl17QRT0M7E1CAwA=	2026-08-03 04:42:02.491971	0	usuario_prueba_hombre			usuario_prueba_hombre@gmail.com	0	1	2026-08-03 04:41:59.988090
+15	pbkdf2_sha256$1200000$fhlCPUKuOnaCnp4nylbRsB$F02Ut9EFse/vgp6Tvd6QSSxnBPhtomLXXo2l2iQ2Eec=	2026-08-03 04:45:34.228337	0	usuario_prueba			usuario_prueba@gmail.com	0	1	2026-08-03 04:45:32.084204

@@ -1,0 +1,38 @@
+id	emisor	texto	imagen	automatico	leido	creado	usuario_id	video
+17	vendedora	Tu pedido #8 (Bikini) cambió de estado: Confirmado.		1	1	2026-08-02 16:13:30.096550	7	NULL
+18	clienta	Hola, ¿cuándo entregan?		0	1	2026-08-02 16:25:46.196648	7	
+19	vendedora	Hola, ya te agendaremos por favor		0	1	2026-08-02 17:18:08.154994	7	
+20	vendedora			0	1	2026-08-02 17:22:06.152574	7	chat/videos/2026/08/video_prueba.mp4
+21	vendedora			0	1	2026-08-02 17:22:54.168598	7	
+22	vendedora	No te olvides depositar		0	1	2026-08-02 17:23:10.465883	7	
+23	vendedora	Tu pedido #8 (Bikini) cambió de estado: En verificación de pago.		1	1	2026-08-02 17:40:50.786376	7	
+24	vendedora	Tu pedido #8 (Bikini) cambió de estado: Confirmado.		1	1	2026-08-02 17:41:24.235128	7	
+25	vendedora	Tu pedido #8 (Bikini) cambió de estado: Entregado.		1	1	2026-08-02 17:43:54.991207	7	
+26	clienta	Hola, tengo una consulta sobre mi pedido #8:		0	1	2026-08-02 18:11:06.686238	7	
+27	clienta	Holaaa, ¿para cuándo las entregas?		0	1	2026-08-03 00:58:16.991256	12	
+28	clienta			0	1	2026-08-03 00:58:37.666683	12	
+29	vendedora	Tu pedido #11 (Slip) cambió de estado: Confirmado.		1	0	2026-08-03 01:17:01.350648	11	
+30	vendedora	Tu pedido #11 (Slip) cambió de estado: Entregado.		1	0	2026-08-03 02:03:01.236129	11	
+31	vendedora	Tu pedido #11 (Slip) cambió de estado: Confirmado.		1	0	2026-08-03 02:03:17.980552	11	
+32	vendedora	Tu pedido #11 (Slip) cambió de estado: Entregado.		1	0	2026-08-03 02:07:02.920757	11	
+33	vendedora	Tu pedido #11 (Slip) cambió de estado: Confirmado.		1	0	2026-08-03 02:07:13.917044	11	
+34	vendedora	Tu pedido #11 (Slip) cambió de estado: Entregado.		1	0	2026-08-03 02:09:49.889761	11	
+35	vendedora	Tu pedido #11 (Slip) cambió de estado: En preparación.		1	0	2026-08-03 03:54:15.006524	11	
+36	vendedora	Tu pedido #11 (Slip) cambió de estado: Entregado.		1	0	2026-08-03 03:56:31.657906	11	
+37	vendedora	Tu pedido #11 (Slip) cambió de estado: En preparación.		1	0	2026-08-03 03:56:38.137920	11	
+38	vendedora	Descuento Lunes solo por hoy		1	0	2026-08-03 04:29:46.362053	7	
+39	vendedora	Descuento Lunes solo por hoy		1	0	2026-08-03 04:29:46.362081	10	
+40	vendedora	Descuento Lunes solo por hoy		1	0	2026-08-03 04:29:46.362094	11	
+41	vendedora	Descuento Lunes solo por hoy		1	0	2026-08-03 04:29:46.362104	12	
+42	vendedora	Descuento en mujeres y varones		1	0	2026-08-03 04:30:54.894421	7	
+43	vendedora	Descuento en mujeres y varones		1	0	2026-08-03 04:30:54.894469	10	
+44	vendedora	Descuento en mujeres y varones		1	0	2026-08-03 04:30:54.894483	11	
+45	vendedora	Descuento en mujeres y varones		1	0	2026-08-03 04:30:54.894493	12	
+46	vendedora	Tu pedido #12 (Tanga) cambió de estado: Confirmado.		1	1	2026-08-03 05:19:49.406256	13	
+47	vendedora	Tu pedido #12 (Tanga) cambió de estado: En preparación.		1	1	2026-08-03 05:20:58.927334	13	
+48	vendedora	Tu pedido #12 (Tanga) cambió de estado: Confirmado.		1	1	2026-08-03 05:24:14.681850	13	
+49	vendedora	Tu pedido #12 (Tanga) cambió de estado: Entregado.		1	1	2026-08-03 05:30:39.955555	13	
+50	clienta	Holaa		0	0	2026-08-03 05:40:10.886561	13	
+51	clienta			0	0	2026-08-03 05:40:42.384247	13	
+52	clienta			0	0	2026-08-03 05:40:48.804831	13	
+53	clienta			0	0	2026-08-03 05:41:00.794236	13	

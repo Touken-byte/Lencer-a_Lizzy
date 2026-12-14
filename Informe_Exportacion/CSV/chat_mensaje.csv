@@ -1,0 +1,139 @@
+id	emisor	texto	imagen	automatico	leido	creado	usuario_id	video
+17	vendedora	Tu pedido #8 (Bikini) cambió de estado: Confirmado.		1	1	2026-08-02 16:13:30.096550	7	NULL
+18	clienta	Hola, ¿cuándo entregan?		0	1	2026-08-02 16:25:46.196648	7	
+19	vendedora	Hola, ya te agendaremos por favor		0	1	2026-08-02 17:18:08.154994	7	
+20	vendedora			0	1	2026-08-02 17:22:06.152574	7	chat/videos/2026/08/video_prueba.mp4
+21	vendedora			0	1	2026-08-02 17:22:54.168598	7	
+22	vendedora	No te olvides depositar		0	1	2026-08-02 17:23:10.465883	7	
+23	vendedora	Tu pedido #8 (Bikini) cambió de estado: En verificación de pago.		1	1	2026-08-02 17:40:50.786376	7	
+24	vendedora	Tu pedido #8 (Bikini) cambió de estado: Confirmado.		1	1	2026-08-02 17:41:24.235128	7	
+25	vendedora	Tu pedido #8 (Bikini) cambió de estado: Entregado.		1	1	2026-08-02 17:43:54.991207	7	
+26	clienta	Hola, tengo una consulta sobre mi pedido #8:		0	1	2026-08-02 18:11:06.686238	7	
+27	clienta	Holaaa, ¿para cuándo las entregas?		0	1	2026-08-03 00:58:16.991256	12	
+28	clienta			0	1	2026-08-03 00:58:37.666683	12	
+29	vendedora	Tu pedido #11 (Slip) cambió de estado: Confirmado.		1	0	2026-08-03 01:17:01.350648	11	
+30	vendedora	Tu pedido #11 (Slip) cambió de estado: Entregado.		1	0	2026-08-03 02:03:01.236129	11	
+31	vendedora	Tu pedido #11 (Slip) cambió de estado: Confirmado.		1	0	2026-08-03 02:03:17.980552	11	
+32	vendedora	Tu pedido #11 (Slip) cambió de estado: Entregado.		1	0	2026-08-03 02:07:02.920757	11	
+33	vendedora	Tu pedido #11 (Slip) cambió de estado: Confirmado.		1	0	2026-08-03 02:07:13.917044	11	
+34	vendedora	Tu pedido #11 (Slip) cambió de estado: Entregado.		1	0	2026-08-03 02:09:49.889761	11	
+35	vendedora	Tu pedido #11 (Slip) cambió de estado: En preparación.		1	0	2026-08-03 03:54:15.006524	11	
+36	vendedora	Tu pedido #11 (Slip) cambió de estado: Entregado.		1	0	2026-08-03 03:56:31.657906	11	
+37	vendedora	Tu pedido #11 (Slip) cambió de estado: En preparación.		1	0	2026-08-03 03:56:38.137920	11	
+38	vendedora	Descuento Lunes solo por hoy		1	0	2026-08-03 04:29:46.362053	7	
+39	vendedora	Descuento Lunes solo por hoy		1	0	2026-08-03 04:29:46.362081	10	
+40	vendedora	Descuento Lunes solo por hoy		1	0	2026-08-03 04:29:46.362094	11	
+41	vendedora	Descuento Lunes solo por hoy		1	0	2026-08-03 04:29:46.362104	12	
+42	vendedora	Descuento en mujeres y varones		1	0	2026-08-03 04:30:54.894421	7	
+43	vendedora	Descuento en mujeres y varones		1	0	2026-08-03 04:30:54.894469	10	
+44	vendedora	Descuento en mujeres y varones		1	0	2026-08-03 04:30:54.894483	11	
+45	vendedora	Descuento en mujeres y varones		1	0	2026-08-03 04:30:54.894493	12	
+46	vendedora	Tu pedido #12 (Tanga) cambió de estado: Confirmado.		1	1	2026-08-03 05:19:49.406256	13	
+47	vendedora	Tu pedido #12 (Tanga) cambió de estado: En preparación.		1	1	2026-08-03 05:20:58.927334	13	
+48	vendedora	Tu pedido #12 (Tanga) cambió de estado: Confirmado.		1	1	2026-08-03 05:24:14.681850	13	
+49	vendedora	Tu pedido #12 (Tanga) cambió de estado: Entregado.		1	1	2026-08-03 05:30:39.955555	13	
+50	clienta	Holaa		0	0	2026-08-03 05:40:10.886561	13	
+51	clienta			0	0	2026-08-03 05:40:42.384247	13	
+52	clienta			0	0	2026-08-03 05:40:48.804831	13	
+53	clienta			0	0	2026-08-03 05:41:00.794236	13	
+54	vendedora	Tu pedido #63 (Bóxer ajustado (Boxer Brief)) cambió de estado: Confirmado.		1	0	2026-08-24 03:12:17.194252	72	
+55	vendedora	Tu pedido #62 (Bóxer ajustado (Boxer Brief)) cambió de estado: Confirmado.		1	0	2026-08-24 03:12:29.159873	18	
+56	vendedora	Tu pedido #61 (Boyshort) cambió de estado: Confirmado.		1	0	2026-08-24 03:12:46.096891	71	
+57	vendedora	Tu pedido #60 (Calzón clasico) cambió de estado: Confirmado.		1	0	2026-08-24 03:13:44.256623	70	
+58	vendedora	Tu pedido #59 (Calzón clasico) cambió de estado: Confirmado.		1	0	2026-08-24 03:13:54.872213	69	
+59	vendedora	Tu pedido #58 (Calzón clasico) cambió de estado: Confirmado.		1	0	2026-08-24 03:14:05.001010	68	
+60	vendedora	Tu pedido #57 (Pañuelos) cambió de estado: Confirmado.		1	0	2026-08-24 03:14:16.770727	67	
+61	vendedora	Tu pedido #56 (Pañuelos) cambió de estado: Confirmado.		1	0	2026-08-24 03:14:28.014058	66	
+62	vendedora	Tu pedido #55 (Pañuelos) cambió de estado: Entregado.		1	0	2026-08-24 03:14:49.361838	65	
+63	vendedora	Tu pedido #54 (Medias infantiles) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:26.868203	64	
+64	vendedora	Tu pedido #53 (Medias infantiles) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:27.343577	63	
+65	vendedora	Tu pedido #52 (Medias Antideslizantes) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:27.706271	22	
+66	vendedora	Tu pedido #51 (Medias Antideslizantes) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:28.087784	20	
+67	vendedora	Tu pedido #50 (Medias Antideslizantes) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:28.513265	16	
+68	vendedora	Tu pedido #49 (Cubre pezón) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:28.905738	62	
+69	vendedora	Tu pedido #48 (Calzón faja) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:29.307770	61	
+70	vendedora	Tu pedido #47 (Calzón faja) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:29.875127	60	
+71	vendedora	Tu pedido #46 (Calzocillo de niño) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:30.278764	59	
+72	vendedora	Tu pedido #45 (Calzocillo de niño) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:30.659799	58	
+73	vendedora	Tu pedido #44 (Tirantes) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:31.022778	57	
+74	vendedora	Tu pedido #43 (Tirantes) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:31.441407	56	
+75	vendedora	Tu pedido #42 (Tirantes) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:31.900959	55	
+76	vendedora	Tu pedido #41 (Bandeau top sin tiros) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:32.293895	54	
+77	vendedora	Tu pedido #40 (Bandeau top sin tiros) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:32.665843	53	
+78	vendedora	Tu pedido #39 (Bandeau top sin tiros) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:33.046921	52	
+79	vendedora	Tu pedido #38 (Top clásico) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:33.419603	51	
+80	vendedora	Tu pedido #37 (Top clásico) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:33.811208	50	
+81	vendedora	Tu pedido #36 (Top clásico) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:34.211087	49	
+82	vendedora	Tu pedido #35 (Medias) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:34.786515	21	
+83	vendedora	Tu pedido #34 (Bóxer suelto) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:35.207512	17	
+84	vendedora	Tu pedido #33 (Medias infantiles) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:35.628596	48	
+85	vendedora	Tu pedido #32 (Colalé) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:35.997406	47	
+86	vendedora	Tu pedido #31 (Colalé) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:36.335131	46	
+87	vendedora	Tu pedido #30 (Colalé) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:36.818062	45	
+88	vendedora	Tu pedido #29 (Colalé) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:37.227401	44	
+89	vendedora	Tu pedido #28 (Colalé) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:37.798657	43	
+90	vendedora	Tu pedido #27 (Colalé) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:38.227626	41	
+91	vendedora	Tu pedido #26 (Colalé) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:38.559658	25	
+92	vendedora	Tu pedido #25 (Colalé) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:39.031265	27	
+93	vendedora	Tu pedido #24 (Colalé) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:39.346237	31	
+94	vendedora	Tu pedido #23 (Colalé) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:39.669463	34	
+95	vendedora	Tu pedido #22 (Fajas) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:40.195861	38	
+96	vendedora	Tu pedido #21 (Fajas) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:40.556249	33	
+97	vendedora	Tu pedido #20 (Corpiño sin armado) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:41.033932	26	
+98	vendedora	Tu pedido #19 (Corpiño sin armado) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:41.462134	32	
+99	vendedora	Tu pedido #18 (Corpiño sin armado) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:41.976033	29	
+100	vendedora	Tu pedido #17 (Corpiño sin armado) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:42.371965	30	
+101	vendedora	Tu pedido #16 (Corpiño) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:42.759729	28	
+102	vendedora	Tu pedido #15 (Corpiño) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:43.402861	24	
+103	vendedora	Tu pedido #14 (Corpiño) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:43.932345	35	
+104	vendedora	Tu pedido #13 (Corpiño) cambió de estado: Confirmado.		1	0	2026-08-24 03:18:44.514449	36	
+105	vendedora	Tu pedido #63 (Bóxer ajustado (Boxer Brief)) cambió de estado: Entregado.		1	0	2026-08-24 03:34:34.038988	72	
+106	vendedora	Tu pedido #62 (Bóxer ajustado (Boxer Brief)) cambió de estado: Entregado.		1	0	2026-08-24 03:34:34.550478	18	
+107	vendedora	Tu pedido #61 (Boyshort) cambió de estado: Entregado.		1	0	2026-08-24 03:34:35.135589	71	
+108	vendedora	Tu pedido #60 (Calzón clasico) cambió de estado: Entregado.		1	0	2026-08-24 03:34:35.562054	70	
+109	vendedora	Tu pedido #59 (Calzón clasico) cambió de estado: Entregado.		1	0	2026-08-24 03:34:36.050234	69	
+110	vendedora	Tu pedido #58 (Calzón clasico) cambió de estado: Entregado.		1	0	2026-08-24 03:34:36.271671	68	
+111	vendedora	Tu pedido #57 (Pañuelos) cambió de estado: Entregado.		1	0	2026-08-24 03:34:36.548046	67	
+112	vendedora	Tu pedido #56 (Pañuelos) cambió de estado: Entregado.		1	0	2026-08-24 03:34:36.891748	66	
+113	vendedora	Tu pedido #54 (Medias infantiles) cambió de estado: Entregado.		1	0	2026-08-24 03:34:37.237282	64	
+114	vendedora	Tu pedido #53 (Medias infantiles) cambió de estado: Entregado.		1	0	2026-08-24 03:34:37.632071	63	
+115	vendedora	Tu pedido #52 (Medias Antideslizantes) cambió de estado: Entregado.		1	0	2026-08-24 03:34:38.140914	22	
+116	vendedora	Tu pedido #51 (Medias Antideslizantes) cambió de estado: Entregado.		1	0	2026-08-24 03:34:38.360812	20	
+117	vendedora	Tu pedido #50 (Medias Antideslizantes) cambió de estado: Entregado.		1	0	2026-08-24 03:34:38.566963	16	
+118	vendedora	Tu pedido #49 (Cubre pezón) cambió de estado: Entregado.		1	0	2026-08-24 03:34:38.840493	62	
+119	vendedora	Tu pedido #48 (Calzón faja) cambió de estado: Entregado.		1	0	2026-08-24 03:34:39.106240	61	
+120	vendedora	Tu pedido #47 (Calzón faja) cambió de estado: Entregado.		1	0	2026-08-24 03:34:39.331648	60	
+121	vendedora	Tu pedido #46 (Calzocillo de niño) cambió de estado: Entregado.		1	0	2026-08-24 03:34:39.597154	59	
+122	vendedora	Tu pedido #45 (Calzocillo de niño) cambió de estado: Entregado.		1	0	2026-08-24 03:34:39.866771	58	
+123	vendedora	Tu pedido #44 (Tirantes) cambió de estado: Entregado.		1	0	2026-08-24 03:34:40.155533	57	
+124	vendedora	Tu pedido #43 (Tirantes) cambió de estado: Entregado.		1	0	2026-08-24 03:34:40.436427	56	
+125	vendedora	Tu pedido #42 (Tirantes) cambió de estado: Entregado.		1	0	2026-08-24 03:34:40.832564	55	
+126	vendedora	Tu pedido #41 (Bandeau top sin tiros) cambió de estado: Entregado.		1	0	2026-08-24 03:34:41.154886	54	
+127	vendedora	Tu pedido #40 (Bandeau top sin tiros) cambió de estado: Entregado.		1	0	2026-08-24 03:34:41.371552	53	
+128	vendedora	Tu pedido #39 (Bandeau top sin tiros) cambió de estado: Entregado.		1	0	2026-08-24 03:34:41.628345	52	
+129	vendedora	Tu pedido #38 (Top clásico) cambió de estado: Entregado.		1	0	2026-08-24 03:34:41.873885	51	
+130	vendedora	Tu pedido #37 (Top clásico) cambió de estado: Entregado.		1	0	2026-08-24 03:34:42.189171	50	
+131	vendedora	Tu pedido #36 (Top clásico) cambió de estado: Entregado.		1	0	2026-08-24 03:34:42.447069	49	
+132	vendedora	Tu pedido #35 (Medias) cambió de estado: Entregado.		1	0	2026-08-24 03:34:42.774005	21	
+133	vendedora	Tu pedido #34 (Bóxer suelto) cambió de estado: Entregado.		1	0	2026-08-24 03:34:42.981088	17	
+134	vendedora	Tu pedido #33 (Medias infantiles) cambió de estado: Entregado.		1	0	2026-08-24 03:34:43.281086	48	
+135	vendedora	Tu pedido #32 (Colalé) cambió de estado: Entregado.		1	0	2026-08-24 03:34:43.490887	47	
+136	vendedora	Tu pedido #31 (Colalé) cambió de estado: Entregado.		1	0	2026-08-24 03:34:43.867437	46	
+137	vendedora	Tu pedido #30 (Colalé) cambió de estado: Entregado.		1	0	2026-08-24 03:34:44.065590	45	
+138	vendedora	Tu pedido #29 (Colalé) cambió de estado: Entregado.		1	0	2026-08-24 03:34:44.264859	44	
+139	vendedora	Tu pedido #28 (Colalé) cambió de estado: Entregado.		1	0	2026-08-24 03:34:44.536954	43	
+140	vendedora	Tu pedido #27 (Colalé) cambió de estado: Entregado.		1	0	2026-08-24 03:34:44.884556	41	
+141	vendedora	Tu pedido #26 (Colalé) cambió de estado: Entregado.		1	0	2026-08-24 03:34:45.165959	25	
+142	vendedora	Tu pedido #25 (Colalé) cambió de estado: Entregado.		1	0	2026-08-24 03:34:45.378841	27	
+143	vendedora	Tu pedido #24 (Colalé) cambió de estado: Entregado.		1	0	2026-08-24 03:34:45.587187	31	
+144	vendedora	Tu pedido #23 (Colalé) cambió de estado: Entregado.		1	0	2026-08-24 03:34:46.029943	34	
+145	vendedora	Tu pedido #22 (Fajas) cambió de estado: Entregado.		1	0	2026-08-24 03:34:46.345630	38	
+146	vendedora	Tu pedido #21 (Fajas) cambió de estado: Entregado.		1	0	2026-08-24 03:34:46.585852	33	
+147	vendedora	Tu pedido #20 (Corpiño sin armado) cambió de estado: Entregado.		1	0	2026-08-24 03:34:46.985600	26	
+148	vendedora	Tu pedido #19 (Corpiño sin armado) cambió de estado: Entregado.		1	0	2026-08-24 03:34:47.293104	32	
+149	vendedora	Tu pedido #18 (Corpiño sin armado) cambió de estado: Entregado.		1	0	2026-08-24 03:34:47.496070	29	
+150	vendedora	Tu pedido #17 (Corpiño sin armado) cambió de estado: Entregado.		1	0	2026-08-24 03:34:47.702317	30	
+151	vendedora	Tu pedido #16 (Corpiño) cambió de estado: Entregado.		1	0	2026-08-24 03:34:48.049175	28	
+152	vendedora	Tu pedido #15 (Corpiño) cambió de estado: Entregado.		1	0	2026-08-24 03:34:48.370613	24	
+153	vendedora	Tu pedido #14 (Corpiño) cambió de estado: Entregado.		1	0	2026-08-24 03:34:48.577604	35	
+154	vendedora	Tu pedido #13 (Corpiño) cambió de estado: Entregado.		1	0	2026-08-24 03:34:48.867704	36	

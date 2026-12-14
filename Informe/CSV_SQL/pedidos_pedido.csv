@@ -1,0 +1,6 @@
+id	tipo_entrega	nota	estado	fecha_estimada_entrega	total	creado	actualizado	clienta_id	direccion_id	notificacion_entrega_pendiente
+8	recogida	Por favor lo más antes posibile	entregado	2026-08-04	36.00	2026-08-02 16:08:50.591733	2026-08-02 17:43:54.939651	7	NULL	0
+9	tienda	Por favor, me espera un máximo de 5 minutos.	en_verificacion	NULL	74.00	2026-08-03 00:49:42.936210	2026-08-03 00:49:42.936238	10	NULL	0
+10	tienda	Soy puntual	en_verificacion	NULL	20.00	2026-08-03 00:53:37.859383	2026-08-03 01:26:19.908680	12	NULL	0
+11	tienda	Gracias de antemano por las prendas	preparacion	2026-08-03	118.75	2026-08-03 00:55:39.966759	2026-08-03 04:20:49.949993	11	NULL	1
+12	tienda		entregado	2026-08-03	24.00	2026-08-03 05:15:17.525593	2026-08-03 05:30:39.950577	13	NULL	0

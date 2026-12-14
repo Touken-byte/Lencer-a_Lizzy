@@ -1,0 +1,6 @@
+id	metodo	estado	comprobante	creado	actualizado	pedido_id	nombre_referencia
+8	whatsapp	verificado		2026-08-02 16:08:50.986590	2026-08-02 16:08:50.986619	8	
+9	qr	pendiente		2026-08-03 00:49:43.004066	2026-08-03 00:49:43.004095	9	Maria Lopez
+10	efectivo	rechazado		2026-08-03 00:53:37.942862	2026-08-03 01:26:19.910209	10	Álvaro Torrez
+11	whatsapp	verificado		2026-08-03 00:55:39.982039	2026-08-03 01:25:14.015634	11	Pablo Baron
+12	qr	verificado		2026-08-03 05:15:17.670105	2026-08-03 05:24:14.852333	12	Ana Laura

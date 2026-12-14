@@ -1,0 +1,7 @@
+id	talla	cantidad	precio_unitario	producto_id	pedido_id	color
+8	S	1	36.00	11	8	verde
+9	XXL	2	10.00	16	9	negro
+10	XXL	3	18.00	17	9	blanco
+11	XXL	1	20.00	21	10	blanco
+12	L	5	23.75	24	11	negro
+13	S	1	24.00	14	12	blanco

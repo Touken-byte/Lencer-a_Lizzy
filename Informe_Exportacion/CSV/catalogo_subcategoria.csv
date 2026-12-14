@@ -1,0 +1,9 @@
+id	nombre	categoria_id	tipo_talla
+1	Arriba	1	brassiere
+2	Abajo	1	letra
+3	Conjuntos	1	letra
+5	Boxer	2	letra
+17	Guantes	9	letra
+18	Calza térmica	9	letra
+19	Medias	9	letra
+20	Pañuelos	9	sin_talla
